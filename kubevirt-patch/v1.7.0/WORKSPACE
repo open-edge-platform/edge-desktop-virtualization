@@ -8429,10 +8429,10 @@ rpm(
 )
 
 rpm(
-    name = "cryptsetup-libs-0__2.7.2-4.el9.x86_64",
-    sha256 = "2249560ee705ab561670f4086a5babbd0e29ee38512a2c0a739ce4eaf34e3892",
+    name = "cryptsetup-libs-0__2.8.8-1.el9.x86_64",
+    sha256 = "133905d124db11602089d3fd533fbd84193fb01698d46fc780e64c5f8e908ced",
     urls = [
-        "http://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/Packages/cryptsetup-libs-2.7.2-4.el9.x86_64.rpm",
+        "http://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/Packages/cryptsetup-libs-2.8.8-1.el9.x86_64.rpm",
     ],
 )
 
@@ -9709,10 +9709,10 @@ rpm(
 )
 
 rpm(
-    name = "webkit2gtk3-jsc-0__2.52.4-1.el9.x86_64",
-    sha256 = "01c9c8f3c7a6d152cfcf3581075aebafb096e9f97e26e5a80b95bff0cf372382",
+    name = "webkit2gtk3-jsc-0__2.54.3-1.el9.x86_64",
+    sha256 = "2ea58e8d51a7fbb54ca97f1914218af40375c4535045327807e3d1e0f96763f0",
     urls = [
-        "http://mirror.stream.centos.org/9-stream/AppStream/x86_64/os/Packages/webkit2gtk3-jsc-2.52.4-1.el9.x86_64.rpm",
+        "http://mirror.stream.centos.org/9-stream/AppStream/x86_64/os/Packages/webkit2gtk3-jsc-2.54.3-1.el9.x86_64.rpm",
     ],
 )
 
